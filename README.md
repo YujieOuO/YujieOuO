@@ -68,7 +68,7 @@ _Jiazi Bu*, Pengyang Ling*, **Yujie Zhou***, Yibin Wang, Yuhang Zang, Tianyi Wei
 [![arXiv](https://img.shields.io/badge/arXiv-2603.12648-b31b1b.svg)](https://arxiv.org/abs/2603.12648) 
 [![Project Page](https://img.shields.io/badge/Project-Website-green)](https://bujiazi.github.io/mvgrpo.github.io/)
 
-**[arXiv 2026]** [Pave-GRPO: Beyond Instantaneous Guidance through Principled Average Velocity Decomposition](https://arxiv.org/abs/2606.01636) \
+**[AAAI 2027]** [Pave-GRPO: Beyond Instantaneous Guidance through Principled Average Velocity Decomposition](https://arxiv.org/abs/2606.01636) \
 _Pengyang Ling*, Jiazi Bu*, **Yujie Zhou***, Yibin Wang, Zhenyu Hu, Zihan Zhang, Yi Jin, Huaian Chen, Yuhang Zang_ \
 [![arXiv](https://img.shields.io/badge/arXiv-2606.01636-b31b1b.svg)](https://arxiv.org/abs/2606.01636)
 [![Project Page](https://img.shields.io/badge/Project-Website-green)](https://bujiazi.github.io/pavegrpo.github.io/)
