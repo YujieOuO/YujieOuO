@@ -10,7 +10,7 @@
 
 - [2026-9 - 2026-11] Research intern at [**ByteDance, Douyin Ranking**](https://www.bytedance.com/).
 
-- 📑 Research interest covers
+- 📑 Research interest covers:
   - Image and Video Generation, Video Editing.
   - Diffusion RL for post-training.
   - RSI for VLM.
