@@ -8,7 +8,7 @@
   
 - [2026-4 - 2026-9] Research intern (_Qingyun Program_) at [**Tencent, Youtu Lab**](https://open.youtu.qq.com/).
 
-- [2026-9 - 2026-11] Research intern at [**ByteDance Douyin, Ranking**](https://www.bytedance.com/).
+- [2026-9 - 2026-11] Research intern at [**ByteDance, Douyin Ranking**](https://www.bytedance.com/).
 
 - 📑 Research interest covers
   - Image and Video Generation, Video Editing
