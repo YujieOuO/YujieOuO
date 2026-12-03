@@ -18,7 +18,7 @@
 
 - 📫 Email is the preferred way to contact him: yujieouo@sjtu.edu.cn.
 
-- 🔍 Actively seeking full-time opportunities in generative modeling.
+- 🔍 On the job market.
 
 ----
 
