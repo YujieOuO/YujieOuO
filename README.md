@@ -11,9 +11,9 @@
 - [2026-9 - 2026-11] Research intern at [**ByteDance, Douyin Ranking**](https://www.bytedance.com/).
 
 - 📑 Research interest covers
-  - Image and Video Generation, Video Editing
+  - Image and Video Generation, Video Editing.
   - Diffusion RL for post-training.
-  - RSI for VLM
+  - RSI for VLM.
   
 
 - 📫 Email is the preferred way to contact him: yujieouo@sjtu.edu.cn.
