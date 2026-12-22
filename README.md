@@ -21,11 +21,6 @@
 - 🔍 On the job market.
 
 ----
-### ✈️ Technical Report
-**[SingVL]**: _Strengthening and Unifying Specialist Capabilities in Vision-Language Models_ \
-[![paper](https://img.shields.io/badge/Technical-Report.svg)](https://www.inclusion-ai.org/SingVL/assets/SingVL-Technical-Report.pdf)
-[![Project Page](https://img.shields.io/badge/Project-Website-green)](https://www.inclusion-ai.org/SingVL/)
-[![GitHub](https://img.shields.io/badge/GitHub-Code-E0E0E0?logo=github)](https://github.com/inclusionAI/SingVL)
 
 ### 📚 Selected Publications
 
@@ -173,6 +168,12 @@ _Jiaqi Wang*, Pan Zhang*, Tao Chu*, Yuhang Cao*, **Yujie Zhou**, Tong Wu, Bin Wa
 [![Project Page](https://img.shields.io/badge/Project-Website-green)](https://v3det.openxlab.org.cn/)
 [![GitHub](https://img.shields.io/badge/GitHub-Code-E0E0E0?logo=github)](https://github.com/V3Det/V3Det)
 [![Hugging Face Spaces](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-yellow)](https://huggingface.co/datasets/yhcao/V3Det_Backup)
+
+### ✈️ Technical Report
+**[SingVL]**: _Strengthening and Unifying Specialist Capabilities in Vision-Language Models_ \
+[![paper](https://img.shields.io/badge/Technical-Report.svg)](https://www.inclusion-ai.org/SingVL/assets/SingVL-Technical-Report.pdf)
+[![Project Page](https://img.shields.io/badge/Project-Website-green)](https://www.inclusion-ai.org/SingVL/)
+[![GitHub](https://img.shields.io/badge/GitHub-Code-E0E0E0?logo=github)](https://github.com/inclusionAI/SingVL)
 
 ### 🏗️ Open Source Projects
 
