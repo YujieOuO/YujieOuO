@@ -23,7 +23,7 @@
 ----
 ### ✈️ Technical Report
 **[SingVL]**: _Strengthening and Unifying Specialist Capabilities in Vision-Language Models_ \
-[![paper](https://img.shields.io/badge/Technical-Report.svg)](https://www.inclusion-ai.org/SingVL/assets/SingVL-Technical-Report.pdf)
+[![paper](https://img.shields.io/badge/Technical-12.22.svg)](https://www.inclusion-ai.org/SingVL/assets/SingVL-Technical-Report.pdf)
 [![Project Page](https://img.shields.io/badge/Project-Website-green)](https://www.inclusion-ai.org/SingVL/)
 [![GitHub](https://img.shields.io/badge/GitHub-Code-E0E0E0?logo=github)](https://github.com/inclusionAI/SingVL)
 
