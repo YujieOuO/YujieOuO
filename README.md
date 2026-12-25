@@ -10,6 +10,8 @@
 
 - [2026-9 - 2026-11] Research intern at [**ByteDance, Douyin Ranking**](https://www.bytedance.com/).
 
+- [2026-11 - Present] Research intern (_Ant-Star_) at [**Ant Group**](https://www.antgroup.com/).
+
 - 📑 Research interest covers:
   - Image and Video Generation, Video Editing.
   - Diffusion RL for post-training.
